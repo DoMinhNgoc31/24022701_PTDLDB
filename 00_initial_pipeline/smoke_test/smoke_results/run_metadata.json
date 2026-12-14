@@ -1,0 +1,19 @@
+{
+  "input_file": "smoke_data.xlsx",
+  "target": "wti",
+  "date_min": "2016-01-01T00:00:00",
+  "date_max": "2022-02-17T00:00:00",
+  "n_rows_after_merge": 1600,
+  "n_exogenous_numeric_features": 6,
+  "horizons": [
+    1
+  ],
+  "split": {
+    "train": 0.7,
+    "calibration": 0.1,
+    "test": 0.2
+  },
+  "missing_policy": "forward-fill predictors only; no backward fill; target rows with missing values excluded",
+  "feature_availability": "external variables shifted by one observed row; verify true release dates for monthly/annual data",
+  "seed": 42
+}

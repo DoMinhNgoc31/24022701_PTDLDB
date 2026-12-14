@@ -1,0 +1,4 @@
+sheet,rows,columns,date_column,date_min,date_max,status
+prices,1600,4,date,2016-01-01,2022-02-17,used
+renewables,77,3,date,2016-01-01,2022-02-14,used
+policy,77,3,date,2016-01-01,2022-02-14,used
