@@ -1,0 +1,74 @@
+{
+  "protocol": "Repeated 10-fold expanding-window time-series CV, multi-seed",
+  "seeds": [
+    7,
+    21,
+    42,
+    73,
+    101
+  ],
+  "n_seeds": 5,
+  "folds": 10,
+  "horizons": [
+    1,
+    5,
+    20
+  ],
+  "development_cutoff_date": "2020-03-16",
+  "final_20_percent_holdout_excluded": true,
+  "core_fraction_of_development": 1.0,
+  "initial_training_fraction_of_core": 0.5,
+  "validation_blocks_contiguous": true,
+  "training_label_maturity_gap": "target_index < first_validation_origin_index",
+  "hyperparameters": {
+    "selection": "Frozen before this robustness run; no tuning on validation folds",
+    "xgb": {
+      "n_estimators": 70,
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "min_child_weight": 3,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 5.0,
+      "reg_alpha": 0.1
+    },
+    "mlp": {
+      "hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "alpha": 0.001,
+      "learning_rate_init": 0.0005,
+      "max_iter": 30,
+      "tol": 0.001,
+      "n_iter_no_change": 12,
+      "early_stopping": false,
+      "batch_size": 512,
+      "solver": "adam",
+      "activation": "relu"
+    },
+    "lstm": {
+      "hidden_size": 16,
+      "epochs": 24,
+      "lr": 0.0005
+    }
+  },
+  "models": [
+    "Persistence",
+    "XGB_WTI_only",
+    "XGB_all_features",
+    "NARX_MLP_exogenous",
+    "ANN_WTI_4lags",
+    "LSTM_WTI_20step"
+  ],
+  "inference": "paired DM-HAC with Bartlett kernel and HLN; Holm corrections",
+  "versions": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "torch": "2.15.0+cpu",
+    "scipy": "1.18.1"
+  }
+}
