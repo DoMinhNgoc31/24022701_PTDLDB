@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "event": "Global_Financial_Crisis",
+      "start": "2008-09-15",
+      "end": "2009-06-30"
+    },
+    {
+      "event": "Oil_Price_Collapse_2014_2016",
+      "start": "2014-06-19",
+      "end": "2016-02-11"
+    },
+    {
+      "event": "COVID_19_Shock_and_Initial_Recovery",
+      "start": "2020-03-11",
+      "end": "2020-09-30"
+    },
+    {
+      "event": "Russia_Ukraine_Conflict",
+      "start": "2022-02-24",
+      "end": "2023-07-24"
+    }
+  ],
+  "horizons": [
+    1,
+    5,
+    20
+  ],
+  "simulations": 1000,
+  "bootstrap_reps": 300,
+  "forecast_methods": [
+    "Persistence",
+    "GBM (positive-price domain only)",
+    "conditional additive FBM"
+  ],
+  "brownian_bridge": "retrospective-only; conditioned on observed event end price; excluded from forecast leaderboard",
+  "common_budget_predictions_included": "True",
+  "negative_WTI": "handled by additive price-difference FBM; GBM omitted at non-positive origin prices",
+  "note": "Event windows are study-defined windows around major shocks; they are not asserted to be the exact eight windows of Celik et al. (2026)."
+}

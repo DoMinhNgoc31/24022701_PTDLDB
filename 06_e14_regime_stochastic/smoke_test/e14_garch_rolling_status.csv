@@ -1,0 +1,3 @@
+status,n_forecasts,n_refits,n_fit_failures,refit_step,event
+ok,199,7,0,30,Global_Financial_Crisis
+ok,415,14,0,30,Oil_Price_Collapse_2014_2016

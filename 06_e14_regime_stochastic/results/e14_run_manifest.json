@@ -1,0 +1,49 @@
+{
+  "events": [
+    {
+      "event": "Global_Financial_Crisis",
+      "start": "2008-09-15",
+      "end": "2009-06-30"
+    },
+    {
+      "event": "Oil_Price_Collapse_2014_2016",
+      "start": "2014-06-19",
+      "end": "2016-02-11"
+    },
+    {
+      "event": "COVID_19_Shock_and_Initial_Recovery",
+      "start": "2020-03-11",
+      "end": "2020-09-30"
+    },
+    {
+      "event": "Russia_Ukraine_Conflict",
+      "start": "2022-02-24",
+      "end": "2023-07-24"
+    }
+  ],
+  "horizons": [
+    1,
+    5,
+    20
+  ],
+  "simulations": 1000,
+  "bootstrap_reps": 300,
+  "lo_null_bootstrap_reps": 500,
+  "garch_refit_step": 10,
+  "methods_added": [
+    "AR(1)-null parametric bootstrap for Lo modified R/S",
+    "paired moving-block bootstrap of MAE/RMSE differences",
+    "rolling one-step AR(1)-GARCH(1,1)-Student-t volatility forecast with QLIKE/MSE/VaR exceptions"
+  ],
+  "forecast_methods": [
+    "Persistence",
+    "GBM (positive-price domain only)",
+    "conditional additive FBM"
+  ],
+  "brownian_bridge": "retrospective-only; conditioned on observed event end price; excluded from forecast leaderboard",
+  "common_budget_predictions_included": "True",
+  "negative_WTI": "handled by additive price-difference FBM; GBM omitted at non-positive origin prices",
+  "lo_modified_rs_inference": "parametric bootstrap under estimated AR(1) short-memory null; not tabulated Lo asymptotic critical values",
+  "garch_rolling": "one-step ahead; refit every configured number of origins; Student-t VaR based on forecast variance",
+  "note": "Event windows are study-defined windows around major shocks; they are not asserted to be the exact eight windows of Celik et al. (2026). MBB tests with small event-origin counts are exploratory."
+}

@@ -1,0 +1,5 @@
+status,n_forecasts,n_refits,n_fit_failures,refit_step,event
+ok,199,20,0,10,Global_Financial_Crisis
+ok,415,42,0,10,Oil_Price_Collapse_2014_2016
+ok,141,15,0,10,COVID_19_Shock_and_Initial_Recovery
+ok,353,36,0,10,Russia_Ukraine_Conflict
