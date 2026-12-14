@@ -1,0 +1,16 @@
+﻿horizon,model,candidate_count,expanding_folds,candidate_fold_fits,selection_metric,seed
+1,E2_XGB_WTI_only,3,2,6,mean expanding-validation RMSE in delta-price space,42
+1,E3_XGB_all_features,3,2,6,mean expanding-validation RMSE in delta-price space,42
+1,NARX_MLP_exogenous,3,2,6,mean expanding-validation RMSE in delta-price space,42
+1,ANN_WTI_4lags,3,2,6,mean expanding-validation RMSE in delta-price space,42
+1,LSTM_WTI_20step,3,2,6,mean expanding-validation RMSE in delta-price space,42
+5,E2_XGB_WTI_only,3,2,6,mean expanding-validation RMSE in delta-price space,42
+5,E3_XGB_all_features,3,2,6,mean expanding-validation RMSE in delta-price space,42
+5,NARX_MLP_exogenous,3,2,6,mean expanding-validation RMSE in delta-price space,42
+5,ANN_WTI_4lags,3,2,6,mean expanding-validation RMSE in delta-price space,42
+5,LSTM_WTI_20step,3,2,6,mean expanding-validation RMSE in delta-price space,42
+20,E2_XGB_WTI_only,3,2,6,mean expanding-validation RMSE in delta-price space,42
+20,E3_XGB_all_features,3,2,6,mean expanding-validation RMSE in delta-price space,42
+20,NARX_MLP_exogenous,3,2,6,mean expanding-validation RMSE in delta-price space,42
+20,ANN_WTI_4lags,3,2,6,mean expanding-validation RMSE in delta-price space,42
+20,LSTM_WTI_20step,3,2,6,mean expanding-validation RMSE in delta-price space,42

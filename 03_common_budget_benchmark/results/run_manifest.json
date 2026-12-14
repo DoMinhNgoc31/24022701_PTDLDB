@@ -1,0 +1,24 @@
+{
+  "mode": "full_common_budget",
+  "horizons": [
+    1,
+    5,
+    20
+  ],
+  "candidate_count_per_learned_model": 3,
+  "expanding_folds_per_horizon": 2,
+  "candidate_fold_fits_per_learned_model_per_horizon": 6,
+  "same_candidate_count_and_fold_count": true,
+  "same_forecast_origin_holdout_as_v3_1": true,
+  "selection_metric": "mean validation RMSE of delta price",
+  "holdout_used_for_tuning": false,
+  "versions": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "torch": "2.15.0+cpu"
+  },
+  "seed": 42
+}

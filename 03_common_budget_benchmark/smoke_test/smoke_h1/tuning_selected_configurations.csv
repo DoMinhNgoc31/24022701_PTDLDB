@@ -1,0 +1,6 @@
+﻿horizon,model,selected_candidate,n_candidates,n_folds,mean_cv_RMSE_delta,mean_cv_MAE_delta,selected_params_json
+1,E2_XGB_WTI_only,2,2,2,1.2124888996774126,0.9193654868249328,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 3, ""n_estimators"": 180, ""reg_alpha"": 0.1, ""reg_lambda"": 5.0, ""subsample"": 0.8}"
+1,E3_XGB_all_features,2,2,2,1.201182725462604,0.9106796639310666,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 3, ""n_estimators"": 180, ""reg_alpha"": 0.1, ""reg_lambda"": 5.0, ""subsample"": 0.8}"
+1,NARX_MLP_exogenous,2,2,2,1.7206657639985856,1.3746179910643896,"{""alpha"": 0.001, ""hidden_layer_sizes"": [32, 16], ""learning_rate_init"": 0.0005}"
+1,ANN_WTI_4lags,2,2,2,1.2018822779779073,0.9084285334154518,"{""alpha"": 0.001, ""hidden_layer_sizes"": [32, 16], ""learning_rate_init"": 0.0005}"
+1,LSTM_WTI_20step,2,2,2,1.1979585012957488,0.9102398459522284,"{""epochs"": 30, ""hidden_size"": 16, ""lr"": 0.0005}"
