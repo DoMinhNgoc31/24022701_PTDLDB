@@ -1,0 +1,57 @@
+﻿sheet,status,raw_rows,variables,observations_in_study_window,columns
+crude oil,loaded,9798,1,4215,wti
+Natural gas,loaded,6676,1,4238,GP
+coal,loaded,4292,1,4287,coal
+Treasury bill rate ,loaded,18161,1,4197,TB
+Long-term yield ,loaded,763,1,201,LTY
+inflation,loaded,63,1,16,I
+Stock return variance ,loaded,2607,1,2408,SRV
+Growth crude oil production,loaded,25,1,17,GOP
+Growth of Import Price Index ,loaded,512,1,201,GIPIO
+Money supply,loaded,698,1,125,M2
+Industrial Production Index,loaded,619,1,201,IPI
+Unemployment rate,loaded,631,1,201,UMP
+energy expend per houshold(scor,loaded,71,1,17,EEPH
+TempAno,loaded,53,1,17,TEMP
+CO2 emission per cap,loaded,52,1,16,co2_per_capita
+patents RE,loaded,22,8,128,solarpv;solarthermal;solarpvthermalhybrid;wind;hydropower;marineandtidal;bioenergy;geothermal
+LCOE,loaded,12,7,83,bioenergyLCOE;geothermalLCOE;offshorewindLCOE;solarphotovoltaicLCOE;concentratedsolarLCOE;hydropowerLCOE;onshorewindLCOE
+Annual change wind energy gener,loaded,53,1,17,AC_WIND_E
+Annual change of solar energy g,loaded,53,1,17,AC_SOLAR_E
+Annual change of hydropower Ene,loaded,53,1,17,AC_HYD_E
+Geopolitical Risk,loaded,71,1,17,GR
+Economic policy uncertainly,loaded,14105,1,6126,EPI
+aligned_feature,asof_previous_session,,1,4214,GP
+aligned_feature,asof_previous_session,,1,4214,coal
+aligned_feature,asof_previous_session,,1,4214,TB
+aligned_feature,asof_previous_session,,1,4202,LTY
+aligned_feature,asof_previous_session,,1,4162,I
+aligned_feature,asof_previous_session,,1,2492,SRV
+aligned_feature,asof_previous_session,,1,4162,GOP
+aligned_feature,asof_previous_session,,1,4202,GIPIO
+aligned_feature,asof_previous_session,,1,4202,M2
+aligned_feature,asof_previous_session,,1,4202,IPI
+aligned_feature,asof_previous_session,,1,4202,UMP
+aligned_feature,asof_previous_session,,1,4162,EEPH
+aligned_feature,asof_previous_session,,1,4162,TEMP
+aligned_feature,asof_previous_session,,1,4162,co2_per_capita
+aligned_feature,asof_previous_session,,1,4162,solarpv
+aligned_feature,asof_previous_session,,1,4162,solarthermal
+aligned_feature,asof_previous_session,,1,4162,solarpvthermalhybrid
+aligned_feature,asof_previous_session,,1,4162,wind
+aligned_feature,asof_previous_session,,1,4162,hydropower
+aligned_feature,asof_previous_session,,1,4162,marineandtidal
+aligned_feature,asof_previous_session,,1,4162,bioenergy
+aligned_feature,asof_previous_session,,1,4162,geothermal
+aligned_feature,asof_previous_session,,1,3154,bioenergyLCOE
+aligned_feature,asof_previous_session,,1,3154,geothermalLCOE
+aligned_feature,asof_previous_session,,1,3154,offshorewindLCOE
+aligned_feature,asof_previous_session,,1,3154,solarphotovoltaicLCOE
+aligned_feature,asof_previous_session,,1,3154,concentratedsolarLCOE
+aligned_feature,asof_previous_session,,1,3154,hydropowerLCOE
+aligned_feature,asof_previous_session,,1,3154,onshorewindLCOE
+aligned_feature,asof_previous_session,,1,4162,AC_WIND_E
+aligned_feature,asof_previous_session,,1,4162,AC_SOLAR_E
+aligned_feature,asof_previous_session,,1,4162,AC_HYD_E
+aligned_feature,asof_previous_session,,1,4162,GR
+aligned_feature,asof_previous_session,,1,4214,EPI

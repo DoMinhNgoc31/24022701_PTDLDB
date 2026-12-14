@@ -1,0 +1,10 @@
+﻿horizon,experiment,outer_folds,n_outer_validation,MAE,RMSE,R2,interpretation
+1,E1_Persistence,2,1138,0.8984797891036906,1.1946464132638064,0.9973338833049432,"Pooled, non-overlapping outer validation blocks; not the final holdout."
+1,E2_XGB_lags_only,2,1138,0.9151611802274109,1.212386204027249,0.9972541149095688,"Pooled, non-overlapping outer validation blocks; not the final holdout."
+1,E3_XGB_all_features,2,1138,0.9063722688439082,1.2005390796111126,0.9973075168712583,"Pooled, non-overlapping outer validation blocks; not the final holdout."
+5,E1_Persistence,2,1128,1.9707180851063832,2.5375589466653614,0.9877744653874462,"Pooled, non-overlapping outer validation blocks; not the final holdout."
+5,E2_XGB_lags_only,2,1128,2.072134622803073,2.6820541700323757,0.986342516933298,"Pooled, non-overlapping outer validation blocks; not the final holdout."
+5,E3_XGB_all_features,2,1128,1.9842303795854606,2.60814871977979,0.9870848253349234,"Pooled, non-overlapping outer validation blocks; not the final holdout."
+20,E1_Persistence,2,1092,4.434285714285714,5.577464943992494,0.937077683193098,"Pooled, non-overlapping outer validation blocks; not the final holdout."
+20,E2_XGB_lags_only,2,1092,4.439977665370648,5.806323981471998,0.9318079829959641,"Pooled, non-overlapping outer validation blocks; not the final holdout."
+20,E3_XGB_all_features,2,1092,4.721585022803028,5.967170374616831,0.9279775513831146,"Pooled, non-overlapping outer validation blocks; not the final holdout."
